@@ -1,0 +1,216 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #121212;
+  color: #f1f1f1;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: #ffcc00;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+header {
+  background-color: #1e1e1e;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #ffcc00;
+}
+
+header img {
+  vertical-align: middle;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 1.8rem;
+  margin-top: 10px;
+}
+
+nav {
+  background-color: #292929;
+  text-align: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #444;
+}
+
+nav a {
+  margin: 0 15px;
+  color: #f1f1f1;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+
+.container1 {
+  display: flex;
+  flex: 1;
+  padding: 20px;
+}
+
+.sidebar1, .sidebar2 {
+  flex: 1;
+}
+
+.container2 {
+  flex: 4;
+}
+
+main {
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+
+main h1, main h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffcc00;
+}
+
+
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background-color: #2c2c2c;
+  color: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+
+button,
+input[type="submit"],
+input[type="reset"] {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #ffcc00;
+  border: none;
+  border-radius: 5px;
+  color: #121212;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+  background-color: #e6b800;
+}
+
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #222;
+}
+
+.cart-table th,
+.cart-table td {
+  border: 1px solid #444;
+  padding: 12px;
+  text-align: center;
+}
+
+.cart-table th {
+  background-color: #333;
+}
+
+.cart-table .total-row td {
+  font-weight: bold;
+  background-color: #111;
+}
+
+
+footer {
+  background-color: #000;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+  margin-top: auto;
+  color: #aaa;
+}
+
+
+@media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .container1 {
+    flex-direction: column;
+  }
+
+  .sidebar1,
+  .sidebar2 {
+    display: none;
+  }
+
+  .container2 {
+    width: 100%;
+  }
+
+  form {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .cart-table {
+    font-size: 14px;
+  }
+}

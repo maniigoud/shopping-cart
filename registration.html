@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  <title>Registration - Bookish</title>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="container">
+      <header>
+        <img src="download.png" alt="Bookish Logo" width="120" height="90" />
+        <h1>BOOKISH - BEST ONLINE EBOOK STORE READ & EXPLORE</h1>
+      </header>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="registration.html">Registration</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </div>
+
+    <div class="container1">
+      <div class="sidebar1"></div>
+      <div class="container2">
+        <main>
+          <h2>Registration Form</h2>
+          <form action="#" method="post" class="registration-form">
+            <div class="form-group">
+              <label for="username">Name: *</label>
+              <input type="text" id="username" name="username" required />
+            </div>
+
+            <div class="form-group">
+              <label for="password">Password: *</label>
+              <input type="password" id="password" name="password" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email ID: *</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number: *</label>
+              <input type="tel" id="phone" name="phno" pattern="[0-9]{10}" required />
+            </div>
+
+            <div class="form-group">
+              <label>Gender: *</label>
+              <label><input type="radio" name="gender" value="male" required /> Male</label>
+              <label><input type="radio" name="gender" value="female" required /> Female</label>
+            </div>
+
+            <div class="form-group">
+              <label>Languages Known: *</label>
+              <label><input type="checkbox" name="languages[]" value="English" /> English</label>
+              <label><input type="checkbox" name="languages[]" value="Telugu" /> Telugu</label>
+              <label><input type="checkbox" name="languages[]" value="Hindi" /> Hindi</label>
+              <label><input type="checkbox" name="languages[]" value="Tamil" /> Tamil</label>
+            </div>
+
+            <div class="form-group">
+              <label for="address">Address: *</label>
+              <textarea id="address" name="address" rows="3" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <button type="submit">Submit</button>
+              <button type="reset">Reset</button>
+            </div>
+
+            <p class="note">* <span style="color:red;">Fields are mandatory</span></p>
+          </form>
+        </main>
+      </div>
+      <div class="sidebar2"></div>
+    </div>
+
+    <footer>
+      <p>&copy; 2024 All rights reserved by Bookish ebooks</p>
+    </footer>
+  </div>
+</body>
+</html>
